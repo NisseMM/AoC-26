@@ -2,7 +2,6 @@
 
 using namespace std;
 
-
 int main()
 {
     map<char, int> counts{};
@@ -19,14 +18,7 @@ int main()
 
     int total{counts['r'] * 6};
     for (auto color : order)
-    {
-        --total;
-
-        if (counts[color] == 0)
-            continue;
-
-        total += counts[color] * 6;
-    }
+        total += counts[color] * 6 - 1;
 
     println("{}", total);
 
