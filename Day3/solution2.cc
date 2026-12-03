@@ -30,9 +30,7 @@ int main()
 
             size_t max_y_dist{rows - row};
             size_t max_x_dist{cols - col};
-            
-            size_t max_dist{min(rows, max_y_dist)};
-            for (size_t dist{1}; dist < max_dist; ++dist)
+            for (size_t dist{1}; dist < max_y_dist; ++dist)
             {
                 for (size_t d1{1}; d1 < max_x_dist; ++d1)
                 {                                           
