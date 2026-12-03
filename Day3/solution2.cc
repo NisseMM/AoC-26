@@ -34,10 +34,10 @@ int main()
             size_t max_dist{min(rows, max_y_dist)};
             for (size_t dist{1}; dist < max_dist; ++dist)
             {
-                for (size_t d1{1}; d1 <= dist; ++d1)
-                { 
+                for (size_t d1{1}; d1 < max_x_dist; ++d1)
+                {                                           
                     size_t d2{dist - d1};
-                    if (d2 > col or d1 >= max_x_dist or d1 >= max_y_dist)
+                    if (d2 > col)
                         continue;
                     
                     if (grid[row + d2][col + d1] and grid[row + d1][col - d2] and grid[row + dist][col + d1 - d2])
