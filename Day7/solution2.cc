@@ -212,7 +212,6 @@ int main()
 
     vector<double> ans_x, ans_y;
 
-    println("Starting Gauss");
     gauss(matrix_x, ans_x);
     gauss(matrix_y, ans_y);
 
